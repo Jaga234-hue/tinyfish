@@ -1,0 +1,56 @@
+{
+  "best_model": "LogisticRegression",
+  "accuracy": 0.7556390977443609,
+  "f1_score": 0.7510708431447403,
+  "recall": 0.7556390977443609,
+  "train_samples": 7338,
+  "test_samples": 798,
+  "original_train": 4519,
+  "vectorizer": {
+    "max_features": 25000,
+    "ngram_range": [
+      1,
+      3
+    ],
+    "feature_count": 19677
+  },
+  "all_results": {
+    "LinearSVC": {
+      "accuracy": 0.7443609022556391,
+      "f1": 0.7402757042611035,
+      "recall": 0.7443609022556391
+    },
+    "LogisticRegression": {
+      "accuracy": 0.7556390977443609,
+      "f1": 0.7510708431447403,
+      "recall": 0.7556390977443609
+    },
+    "NaiveBayes": {
+      "accuracy": 0.7130325814536341,
+      "f1": 0.7192849287292792,
+      "recall": 0.7130325814536341
+    },
+    "RandomForest": {
+      "accuracy": 0.6942355889724311,
+      "f1": 0.6720799937308239,
+      "recall": 0.6942355889724311
+    }
+  },
+  "class_distribution": {
+    "original": {
+      "1": 1572,
+      "0": 2446,
+      "-1": 501
+    },
+    "balanced": {
+      "1": 2446,
+      "0": 2446,
+      "-1": 2446
+    },
+    "test": {
+      "1": 278,
+      "0": 432,
+      "-1": 88
+    }
+  }
+}

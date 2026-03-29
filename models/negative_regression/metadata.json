@@ -1,0 +1,11 @@
+{
+  "model_type": "LinearSVR",
+  "mae": 0.12795480197481424,
+  "best_params": {
+    "C": 2,
+    "epsilon": 0.0,
+    "loss": "epsilon_insensitive"
+  },
+  "features": "TF-IDF with n-grams (1-2)",
+  "max_features": 20000
+}
